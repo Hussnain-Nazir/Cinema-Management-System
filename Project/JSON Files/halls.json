@@ -1,0 +1,72 @@
+[
+  {
+    "hallNumber": 1,
+    "maintenance": false,
+    "seats": [
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAABBAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA"
+    ]
+  },
+  {
+    "hallNumber": 2,
+    "maintenance": false,
+    "seats": [
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA"
+    ]
+  },
+  {
+    "hallNumber": 3,
+    "maintenance": false,
+    "seats": [
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA"
+    ]
+  },
+  {
+    "hallNumber": 4,
+    "maintenance": false,
+    "seats": [
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA"
+    ]
+  },
+  {
+    "hallNumber": 5,
+    "maintenance": false,
+    "seats": [
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA",
+      "AAAAAAAAAA"
+    ]
+  }
+]

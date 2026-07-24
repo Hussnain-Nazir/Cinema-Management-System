@@ -1,0 +1,47 @@
+{
+  "normalBookings": [
+    {
+      "bookingID": 10001,
+      "bookingTime": 1765986411,
+      "cancelled": false,
+      "customerID": 0,
+      "customerName": "Ayesha",
+      "hallNum": 1,
+      "isVIP": false,
+      "movieID": 10001,
+      "payment": {
+        "amount": 10.449999809265137,
+        "completed": true,
+        "method": "Cash",
+        "transactionID": "TXN26933"
+      },
+      "seatCol": 4,
+      "seatRow": 3,
+      "showtime": "10:00"
+    }
+  ],
+  "vipBookings": [
+    {
+      "booking": {
+        "bookingID": 10001,
+        "bookingTime": 1765986507,
+        "cancelled": false,
+        "customerID": 10001,
+        "customerName": "Alice Cooper",
+        "hallNum": 1,
+        "isVIP": true,
+        "movieID": 10001,
+        "payment": {
+          "amount": 7.840000152587891,
+          "completed": true,
+          "method": "Card",
+          "transactionID": "TXN24949"
+        },
+        "seatCol": 5,
+        "seatRow": 3,
+        "showtime": "10:00"
+      },
+      "priority": 100
+    }
+  ]
+}

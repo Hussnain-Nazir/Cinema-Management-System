@@ -1,0 +1,23 @@
+[
+  {
+    "name": "John Smith",
+    "password": "staff123",
+    "salary": 3500.0,
+    "staffID": 10001,
+    "username": "john"
+  },
+  {
+    "name": "Sarah Johnson",
+    "password": "staff456",
+    "salary": 3800.0,
+    "staffID": 10002,
+    "username": "sarah"
+  },
+  {
+    "name": "Mike Davis",
+    "password": "staff789",
+    "salary": 3200.0,
+    "staffID": 10003,
+    "username": "mike"
+  }
+]

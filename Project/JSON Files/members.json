@@ -1,0 +1,54 @@
+[
+  {
+    "bookingHistory": 1,
+    "discount": 0.25,
+    "expiry": {
+      "day": 31,
+      "month": 12,
+      "year": 2026
+    },
+    "memberID": 10001,
+    "name": "Alice Cooper",
+    "pin": "1234",
+    "type": "VIP"
+  },
+  {
+    "bookingHistory": 0,
+    "discount": 0.20000000298023224,
+    "expiry": {
+      "day": 30,
+      "month": 6,
+      "year": 2026
+    },
+    "memberID": 10002,
+    "name": "Bob Wilson",
+    "pin": "5678",
+    "type": "Platinum"
+  },
+  {
+    "bookingHistory": 0,
+    "discount": 0.15000000596046448,
+    "expiry": {
+      "day": 15,
+      "month": 9,
+      "year": 2026
+    },
+    "memberID": 10003,
+    "name": "Charlie Brown",
+    "pin": "9012",
+    "type": "Gold"
+  },
+  {
+    "bookingHistory": 0,
+    "discount": 0.10000000149011612,
+    "expiry": {
+      "day": 20,
+      "month": 8,
+      "year": 2026
+    },
+    "memberID": 10004,
+    "name": "Diana Prince",
+    "pin": "3456",
+    "type": "Silver"
+  }
+]

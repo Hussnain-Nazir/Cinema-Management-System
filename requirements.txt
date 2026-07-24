@@ -1,0 +1,48 @@
+# Cinema Management System — Build & Dependency Requirements
+# ------------------------------------------------------------
+# This is a C++ project, not a Python project. There is no package
+# manager (pip/npm) involved. This file documents the toolchain and
+# library dependencies required to build and run the application.
+
+## Language Standard
+C++17 or later
+
+## Compiler (any ONE of the following)
+g++      >= 7.0      (GCC)
+clang++  >= 5.0       (LLVM/Clang)
+cl.exe   (MSVC, Visual Studio 2017 or later)
+
+## Required Libraries
+nlohmann/json (json.hpp)     -- Single-header JSON library, included in this repository.
+                                 No installation via a package manager is required.
+                                 Source: https://github.com/nlohmann/json
+
+## Standard Library Headers Used (bundled with any C++17 compiler)
+<iostream>
+<fstream>
+<sstream>
+<string>
+<vector>
+<algorithm>
+<map>
+<unordered_map>
+<queue>
+<memory>
+<ctime>
+<iomanip>
+<limits>
+
+## Build Command
+g++ -std=c++17 -O2 -o CinemaSystem Project.cpp
+
+## Runtime Requirements
+- The "JSON Files/" directory must exist in the same working directory as the
+  compiled executable, containing:
+    admin.json, bookings.json, feedbacks.json, halls.json,
+    members.json, movies.json, staff.json
+- Read/write filesystem permissions in the project directory.
+
+## Optional Tools
+- Git (for cloning/version control)
+- Make or CMake (optional, for automating the build; not required for a
+  single-file compilation)
