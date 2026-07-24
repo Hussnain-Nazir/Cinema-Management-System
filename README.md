@@ -64,7 +64,7 @@ Cinema-Management-System/
 │       ├── members.json
 │       ├── movies.json
 │       └── staff.json
-├── Report.pdf               # Project documentation and report
+├── Report.pdf               # Project Report
 ├── requirements.txt
 └── README.md
 ```
